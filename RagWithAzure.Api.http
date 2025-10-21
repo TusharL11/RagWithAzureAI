@@ -1,0 +1,17 @@
+
+GET http://localhost:5062/ask?question=best free tools for driagrams?
+Accept: application/json
+
+###
+
+GET http://localhost:5062/ask?question=what is the Chain of Responsibility Pattern?
+Accept: application/json
+
+###
+
+
+GET http://localhost:5062/ask?question=do I have anything on applying the Result Pattern in C#?
+Accept: application/json
+
+###
+
